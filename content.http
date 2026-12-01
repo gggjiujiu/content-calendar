@@ -19,3 +19,21 @@ Content-Type: application/json
     "dateUpdated": null,
     "url": ""
 }
+
+### Update existing content
+PUT http://localhost:8080/api/content/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "MY FIRST POST",
+  "desc": "MY FIRST POST",
+  "status": "IDEA",
+  "contentType": "ARTICLE",
+  "dateCreated": "2026-11-29T17:43:54.246832",
+  "dateUpdated": "2026-11-29T17:43:54.246832",
+  "url": "http://localhost:8080/my-first-blog-post"
+}
+
+### Delete by id
+DELETE http://localhost:8080/api/content/2
